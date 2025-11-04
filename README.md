@@ -465,8 +465,6 @@ If you find this project useful, please consider giving it a star!
 
 **Built with ❤️ using the MERN Stack**
 
-**Version:** 1.1.0 | **Status:** ✅ Production Ready | **Last Updated:** 2024
-
 ---
 
 ## 📧 Contact
